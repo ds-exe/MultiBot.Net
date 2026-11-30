@@ -14,14 +14,14 @@ public class TimeCommandModule(DatabaseService databaseService, UntilReminderSer
         { "cest", "Etc/GMT-2" },
         { "cst", "Etc/GMT+6" },
         { "cdt", "Etc/GMT+5" },
-        { "ct", "Canada/Central" },
+        { "ct", "US/Central" },
         { "est", "Etc/GMT+5" },
         { "edt", "Etc/GMT+4" },
-        { "et", "Canada/Eastern" },
+        { "et", "US/Eastern" },
         { "jst", "Etc/GMT-9" },
         { "pst", "Etc/GMT+8" },
         { "pdt", "Etc/GMT+7" },
-        { "pt", "Canada/Pacific" }
+        { "pt", "US/Pacific" }
     };
 
     private const string SlashDateRegex = @"^(\d{1,2})/(\d{1,2})/?(\d{4})?$";
