@@ -21,7 +21,11 @@ public class TimeCommandModule(DatabaseService databaseService, UntilReminderSer
         { "jst", "Etc/GMT-9" },
         { "pst", "Etc/GMT+8" },
         { "pdt", "Etc/GMT+7" },
-        { "pt", "US/Pacific" }
+        { "pt", "US/Pacific" },
+        { "nz", "Pacific/Auckland" },
+        { "nzt", "Pacific/Auckland" },
+        { "nzst", "Etc/GMT-12" },
+        { "nzdt", "Etc/GMT-13" }
     };
 
     private const string SlashDateRegex = @"^(\d{1,2})/(\d{1,2})/?(\d{4})?$";
